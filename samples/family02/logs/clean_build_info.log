@@ -1,0 +1,10 @@
+]633;E;echo "Compiler:";ad4b205c-b62c-40d3-8716-f7ffe4b95680]633;CCompiler:
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Architecture:
+x86_64
+Binary format:
+samples/family02/bin/family02_clean: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=873bb8e75e99dfb89e6ce773584cbf71384234af, for GNU/Linux 3.2.0, with debug_info, not stripped
+Size:
+19544 samples/family02/bin/family02_clean
+SHA-256:
+abb330ad902338d8ace88fdb204fcee83dadb4480c4f5e7885fc88478bdc5777  samples/family02/bin/family02_clean

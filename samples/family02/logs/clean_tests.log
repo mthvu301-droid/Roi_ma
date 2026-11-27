@@ -1,0 +1,29 @@
+=== Compiler ===
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+=== Architecture ===
+x86_64
+=== Tests ===
+$ ./samples/family02/bin/family02_clean 3 5
+a=3 b=5 sum=8 diff=-2
+exit_code=0
+
+$ ./samples/family02/bin/family02_clean -4 6
+a=-4 b=6 sum=2 diff=-10
+exit_code=0
+
+$ ./samples/family02/bin/family02_clean 0 0
+a=0 b=0 sum=0 diff=0
+exit_code=0
+
+$ ./samples/family02/bin/family02_clean 1000000 -1000000
+a=1000000 b=-1000000 sum=0 diff=2000000
+exit_code=0
+
+$ ./samples/family02/bin/family02_clean 1000001 2
+invalid
+exit_code=2
+
+$ ./samples/family02/bin/family02_clean abc 2
+invalid
+exit_code=2
+
